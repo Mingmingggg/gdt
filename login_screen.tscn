@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dt8qtgfewdncc"]
+
+[ext_resource type="Script" uid="uid://maobdy6wucyt" path="res://login_screen.gd" id="1_wplbs"]
+[ext_resource type="PackedScene" uid="uid://p01fb6nvi144" path="res://src/main.tscn" id="2_7xvqn"]
+
+[node name="LoginScreen" type="CanvasLayer" unique_id=1275170161]
+script = ExtResource("1_wplbs")
+main_game_scene = ExtResource("2_7xvqn")
