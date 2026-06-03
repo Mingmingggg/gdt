@@ -7,8 +7,7 @@
 ##
 ##[br][br]
 ## Cutscenes may or may not have duration, and only one cutscene may be active at a time. Field
-## gameplay is stopped for the entire duration of the active cutscene.
-## Gameplay is stopped by emitting the global [signal FieldEvents.input_paused] signal.
+## gameplay is stopped for the entire duration of the active cutscene. Gameplay is stopped by emitting the global [signal FieldEvents.input_paused] signal.
 ## AI and player objects respond to this signal. For examples or responses to this signal, see
 ## [member GamepieceController.is_paused] or [method FieldCursor._on_input_paused].
 ##
@@ -52,8 +51,7 @@ func run() -> void:
 	_is_cutscene_in_progress = false
 
 
-## Play out the specific events of the cutscene.
-## This method is intended to be overridden by derived cutscene types.
+## Play out the specific events of the cutscene. This method is intended to be overridden by derived cutscene types.
 ## [br][br]May or may not be asynchronous.
 func _execute() -> void:
 	pass

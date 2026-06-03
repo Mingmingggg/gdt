@@ -23,7 +23,7 @@ var action: BattlerAction:
 		# FORCE WIDE BUTTON TO PREVENT ICON OVERLAP
 		# 580px is massive and guarantees the text won't push the icon
 		# =========================================================
-		var forced_width = 860 
+		var forced_width = 990 
 		var forced_height = 60
 		
 		custom_minimum_size = Vector2(forced_width, forced_height)

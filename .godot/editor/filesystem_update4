@@ -1,0 +1,4 @@
+res://src/main.tscn
+res://src/field/gamepieces/controllers/cursor/tileset_cursor.tres
+res://overworld/maps/tilesets/kenney_terrain.tres
+res://src/field/gameboard/debug/tileset_debug_pathfinder_map.tres
